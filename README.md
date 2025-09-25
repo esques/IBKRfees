@@ -6,6 +6,12 @@
 
 A experimental fee calculator for Interactive Brokers (IBKR) ETF trading on the Xetra market in Germany. This application attempts to compare fixed vs. tiered pricing structures.
 
+## 🌐 Live Demo
+
+**Try the calculator**: [https://esques.github.io/IBKRfees/](https://esques.github.io/IBKRfees/)
+
+⚠️ **Remember**: This is experimental software - do not use for actual investment decisions!
+
 ## Features
 
 - **Real-time Fee Calculation**: Enter any order size in EUR and get instant fee estimates
